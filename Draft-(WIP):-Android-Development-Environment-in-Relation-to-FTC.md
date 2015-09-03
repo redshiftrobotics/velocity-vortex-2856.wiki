@@ -1,0 +1,1 @@
+Throughout the past week we have been working with the new software used by First Robotics for this season (and presumably future seasons) of the First Tech Challenge. Although there is not outstanding documentation, it is relatively easy to figure out basic functionality of the libraries written by Qualcomm simply by reading through the example code. This (WIP)
