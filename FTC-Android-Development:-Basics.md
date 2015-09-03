@@ -15,7 +15,7 @@ Some of the terminology is a little bit convoluted, for instance First calls the
 
 _tl;dr: The FTC SDK is actually just an app under which programs (opmodes) run._
 
-#Setup [WIP]
+#Setup
 Android Studio is a relatively heavy program, and as such there are some general guidelines to be followed when installing and working with it [this section should be expanded upon]:
 * If WiFi speeds are less than about 20mbps down, installers should be stored on-site so as to reduce install times (although this is a good idea regardless of internet speeds).
 * On slower computers, multitasking while using Android Studio is generally a bad idea and can result in crashes.
