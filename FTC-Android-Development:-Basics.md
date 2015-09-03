@@ -20,7 +20,11 @@ Android Studio is a relatively heavy program, and as such there are some general
 * If WiFi speeds are less than about 20mbps down, installers should be stored on-site so as to reduce install times (although this is a good idea regardless of internet speeds).
 * On slower computers, multitasking while using Android Studio is generally a bad idea and can result in crashes.
 
-As Java is developed to be compatible platform wide, it works nicely on Windows and Unix based systems. We have run it on OSX, Windows, and Linux (Arch and Debian in this case) with minimal problems. The only issue we have come across is the OSX and Windows both use a Media Transfer Protocol (MTP) to communicate with the Android devices where as Linux systems use Picture Transfer Protocol (PTP). For our purposes they work the same, however each mode must be set on the phone itself. This can be a little bit of a hassle and it is easier to just install packages on Linux which add support for MTP. [Add information about USB debugging and more about RC configuration]
+As Java is developed to be compatible platform wide, it works nicely on Windows and Unix based systems. We have run it on OSX, Windows, and Linux (Arch and Debian in this case) with minimal problems. The only issue we have come across is the OSX and Windows both use a Media Transfer Protocol (MTP) to communicate with the Android devices where as Linux systems use Picture Transfer Protocol (PTP). For our purposes they work the same, however each mode must be set on the phone itself. This can be a little bit of a hassle and it is easier to just install packages on Linux which add support for MTP.
+
+USB debugging is also an important factor in connecting to the RC to upload code from Android Studio. This needs to be enabled on the phone side and can be accessed in the developer options of the device. If it is note enabled the device will not appear in the IDE.
+
+Also a fair amount of configuration needs to be done on the RC side. This will be discussed further in a later post.
 
 _tl;dr: If a device is displaying as null or offline in Android Studio check that it is in MTP mode, that USB Debugging is enabled and that the computer has the correct drivers installed._
 
