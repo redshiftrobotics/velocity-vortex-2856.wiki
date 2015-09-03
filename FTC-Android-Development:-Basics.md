@@ -3,15 +3,6 @@ Throughout the past week we have been working with the new software used by Firs
 
 _tl;dr: We've been experimenting with the new development platform provided by First and will be dumping our findings here._
 
-#Setup [WIP]
-Android Studio is a relatively heavy program, and as such there are some general guidelines to be followed when installing and working with it [this section should be expanded upon]:
-* If WiFi speeds are less than about 20mbps down, installers should be stored on-site so as to reduce install times (although this is a good idea regardless of internet speeds).
-* On slower computers, multitasking while using Android Studio is generally a bad idea and can result in crashes.
-
-As Java is developed to be compatible platform wide, it works nicely on Windows and Unix based systems. We have run it on OSX, Windows, and Linux (Arch and Debian in this case) with minimal problems. The only issue we have come across is the OSX and Windows both use a Media Transfer Protocol (MTP) to communicate with the Android devices where as Linux systems use Picture Transfer Protocol (PTP). For our purposes they work the same, however each mode must be set on the phone itself. This can be a little bit of a hassle and it is easier to just install packages on Linux which add support for MTP. [Add information about USB debugging and more about RC configuration]
-
-_tl;dr: If a device is displaying as null or offline in Android Studio check that it is in MTP mode, that USB Debugging is enabled and that the computer has the correct drivers installed._
-
 #Terminology [WIP]
 **OpMode:** A program that is run on the robot.
 
@@ -20,9 +11,18 @@ _tl;dr: If a device is displaying as null or offline in Android Studio check tha
 **Driver Station App (DS):** The device that runs the OpModes and displays telemetry from the Robot Control App.
 
 
-Some of the terminology is a little bit convoluted, for instance First calls the Robot Controller App an SDK. The Git repo is entitled ftc_sdk which is misleading because it is not actually an SDK, it is just an app that should be opened in Android Studio. Which brings us to the next section.
+Some of the terminology is a little bit convoluted, for instance First calls the Robot Controller App an SDK. The Git repo is entitled ftc_sdk which is misleading because it is not actually an SDK, it is just an app that should be opened in Android Studio under which all the programs the robot will use are run. Which brings us to the next section.
 
 _tl;dr: The FTC SDK is actually just an app under which programs (opmodes) run._
+
+#Setup [WIP]
+Android Studio is a relatively heavy program, and as such there are some general guidelines to be followed when installing and working with it [this section should be expanded upon]:
+* If WiFi speeds are less than about 20mbps down, installers should be stored on-site so as to reduce install times (although this is a good idea regardless of internet speeds).
+* On slower computers, multitasking while using Android Studio is generally a bad idea and can result in crashes.
+
+As Java is developed to be compatible platform wide, it works nicely on Windows and Unix based systems. We have run it on OSX, Windows, and Linux (Arch and Debian in this case) with minimal problems. The only issue we have come across is the OSX and Windows both use a Media Transfer Protocol (MTP) to communicate with the Android devices where as Linux systems use Picture Transfer Protocol (PTP). For our purposes they work the same, however each mode must be set on the phone itself. This can be a little bit of a hassle and it is easier to just install packages on Linux which add support for MTP. [Add information about USB debugging and more about RC configuration]
+
+_tl;dr: If a device is displaying as null or offline in Android Studio check that it is in MTP mode, that USB Debugging is enabled and that the computer has the correct drivers installed._
 
 #Developing
 This section will be broken up into smaller categories each relating to something interesting we discovered while setting up and using the development environment.
