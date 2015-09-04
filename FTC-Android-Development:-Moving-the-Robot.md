@@ -12,7 +12,12 @@ Basically on the Robot Controller navigating into 'Settings' and the 'Configure'
     
     drive_motor_controller = hardwareMap.dcMotorController.get("drive_controller");
 
-    left_motor = hardwareMap.dcMotor.get ("left_drive");
-    right_motor = hardwareMap.dcMotor.get ("right_drive");
+    left_motor = hardwareMap.dcMotor.get ("left_motor");
+    right_motor = hardwareMap.dcMotor.get ("right_motor");
 
-The first line assigns the DcMotorController named driver_motor_controller to the Drive Controller that is interfacing 
+The first line assigns the DcMotorController named driver_motor_controller to the Drive Controller that has been named 'drive_controller' in the active configuration file on the RC. Then it assigns the DcMotors (DcMotor is a class just like DcMotorController of which instances are created) to their respective motors specified in the config. You can then set the motor speed with some code like this:
+
+    left_motor.setPower(lpower);
+    right_motor.setPower(rpower);
+
+lpower and rpower are typically (for Teliop at least) set to a scaled value of the joystick inputs... Also on the topic of gamepads, the buttons are now booleans! Cleaner if statements!
