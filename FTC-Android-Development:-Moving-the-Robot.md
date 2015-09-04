@@ -1,10 +1,6 @@
 #Introduction
 
-There are many different elements that come together to physically move a robot. Here is our findings on controlling motors and servos using the First Libraries.
-
-#Overview
-
-The main communication is between the RC and DS (obviously). The RC then interprets the information coming from the DS and uses it in whatever way is specified in the currently running OpMode, dishing out and receiving values from the other controllers (motor, servo, I2C, etc).
+There are many different elements that come together to physically move a robot. Here is our findings on controlling motors and servos using the First Libraries. Communication is between the RC and DS (obviously). The RC then interprets the information coming from the DS and uses it in whatever way is specified in the currently running OpMode, dishing out and receiving values from the other controllers (motor, servo, I2C, etc).
 
 #Configuration
 
