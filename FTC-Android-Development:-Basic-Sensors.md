@@ -20,6 +20,11 @@ Declaring variables such as:
 should all be done in init() and the assigning them to physical devices should be done in loop().
 
 # Onboard Phone Sensors
+
+See [this FTC forum post][1] for some details.
+
+# Image Processing
+
 _Coming Soon_
-#Image Processing
-_Coming Soon_
+
+ [1]: http://ftcforum.usfirst.org/showthread.php?4473-Access-to-phone-sensors&highlight=phone+sensors
