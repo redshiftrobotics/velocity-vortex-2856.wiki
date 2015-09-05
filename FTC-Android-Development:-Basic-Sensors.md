@@ -20,6 +20,6 @@ Declaring variables such as:
 should all be done in init() and the assigning them to physical devices should be done in loop().
 
 # Onboard Phone Sensors
-
+_Coming Soon_
 #Image Processing
 _Coming Soon_
