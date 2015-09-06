@@ -21,7 +21,7 @@ should all be done in init() and the assigning them to physical devices should b
 
 # Onboard Phone Sensors
 
-Onboard sensors can be interfaced with in almost the same way as with any Android app. The one issue that arose while we were testing them out was getting application context. In Android you can easily get application context from a method in the Activity class. However, in an opmode, none of the inherited classes inherit Activity. There are ways around this, but after some research we came across a solution. Qualcomm has added some functionality into their hardwareMap method which allows you to get application context. To see how its done see [this FTC forum post][1] for some details.
+Onboard sensors can be interfaced with in almost the same way as with any Android app. The one issue that arose while we were testing them out was getting application context. In Android you can easily get application context from a method in the Activity class. However, in an opmode, none of the inherited classes inherit Activity. There are some complex ways to get around this, but after some research we came across a simple solution. Qualcomm has added some functionality into their hardwareMap method which allows you to get application context. To see how its done see [this FTC forum post][1] for some details.
 
 # Image Processing
 
