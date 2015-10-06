@@ -16,19 +16,15 @@ To create the actual xml file, just use the following format:
         </MotorController>
     </Robot>
 
-If you want to have a specific configuration, here is the syntax for these:
-
-Motor Controller
+If you want to use a motor controller with two motors, use the following syntax:
 
     <MotorController name="drive_controller" >
         <Motor name="right_drive" port="1" />
         <Motor name="left_drive" port="2" />
     </MotorController>
 
-Core Device Interface
+TO use an I2C device with the Core Device Interface Module, use this configuration. 
 
-    <?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
-    <Robot>
-        <DeviceInterfaceModule name="Device Interface Module 1" serialNumber="AL00VEZD">
-        </DeviceInterfaceModule>
-    </Robot>
+    <DeviceInterfaceModule name="Device Interface Module 1" serialNumber="AL00VEZD">
+        <I2cDevice name="imu" port="0" />
+    </DeviceInterfaceModule>
