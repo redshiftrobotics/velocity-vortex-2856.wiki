@@ -15,3 +15,17 @@ To create the actual xml file, just use the following format:
             <Motor name="left_drive" port="2" />
         </MotorController>
     </Robot>
+
+If you want to have a specific configuration, here is the syntax for these:
+Motor Controller
+    <MotorController name="drive_controller" >
+        <Motor name="right_drive" port="1" />
+        <Motor name="left_drive" port="2" />
+    </MotorController>
+
+Core Device Interface
+    <?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+    <Robot>
+        <DeviceInterfaceModule name="Device Interface Module 1" serialNumber="AL00VEZD">
+        </DeviceInterfaceModule>
+    </Robot>
