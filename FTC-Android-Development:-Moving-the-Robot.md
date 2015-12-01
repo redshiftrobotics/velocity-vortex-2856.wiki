@@ -16,4 +16,4 @@ The first line assigns the DcMotorController named driver_motor_controller to th
     left_motor.setPower(lpower);
     right_motor.setPower(rpower);
 
-lpower and rpower are typically (for Teliop at least) set to a scaled value of the joystick inputs... Also on the topic of gamepads, the buttons are now booleans! Cleaner if statements!
+lpower and rpower are typically (for Teleop at least) set to a scaled value of the joystick inputs... Also on the topic of gamepads, the buttons are now booleans! Cleaner if statements!
